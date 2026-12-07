@@ -1,5 +1,7 @@
 # Monitor Siemens S7
 
+[Portale ufficiale Hicks](https://www.xhicks.com/)
+
 Applicazione desktop Hicks per Windows che permette di leggere e modificare variabili nei **blocchi dati (DB) dei PLC Siemens** tramite il protocollo S7 classico. Un progetto YAML raccoglie più server, anche con numeri di DB diversi. L’operatore avvia il polling, osserva i valori nella stessa griglia e conferma le scritture direttamente nella cella.
 
 ![Monitor Siemens S7 con due server, una variabile in modifica e le righe del server offline in arancione](docs/immagini/monitor-siemens-s7.png)
