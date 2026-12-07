@@ -1,0 +1,65 @@
+QMainWindow, QDialog, QWidget#surface { background: white; }
+QLabel { background: transparent; color: #101418; }
+QToolTip { color: white; background: #22292a; border: 1px solid #444c4c; padding: 5px; }
+QFrame#topBar { background: white; border-bottom: 1px solid #dfe2dc; }
+QFrame#topBar QToolButton { border: 0; border-radius: 3px; padding: 5px 13px; font-weight: 600; }
+QFrame#topBar QToolButton:hover, QFrame#topBar QToolButton:pressed { background: #f0f3cc; }
+QMenu { background: white; border: 1px solid #c9cfc7; padding: 5px; }
+QMenu::item { padding: 7px 24px 7px 12px; }
+QMenu::item:selected { background: #f0f3cc; color: #101418; }
+QMenu::separator { height: 1px; margin: 4px; background: #dfe2dc; }
+QFrame#projectBar { background: #101418; border: none; }
+QFrame#networkTile { background: #242b2c; border-radius: 6px; border: 1px solid #464d4c; }
+QLabel#projectCaption { font: bold 10px "Consolas"; color: #bdc3bd; }
+QLabel#fileTitle { font: bold 25px "Consolas"; color: white; }
+QLabel#runLabel { color: white; font-weight: 600; }
+QLabel#intervalLabel { color: #d5dad6; }
+QFrame#intervalField { background: #2a3031; border: 1px solid #555d5b; border-radius: 4px; }
+QSpinBox#interval { color: #ffffff; background: transparent; border: 0; font: 14px "Consolas"; min-height: 23px; }
+QToolButton#intervalPresets { background: transparent; border: 0; padding: 3px; }
+QToolButton#intervalPresets::menu-indicator { image: none; }
+QToolButton#intervalPresets:hover { background: #454d49; }
+QStatusBar { background: #e9ebe5; border-top: 1px solid #dfe2dc; }
+QStatusBar::item { border: 0; }
+QStatusBar QLabel { color: #434d4b; font-size: 12px; }
+QLabel#footerMono { font: 12px "Consolas"; color: #56605f; }
+QWidget#sidebar, QFrame#sidePart, QTreeWidget#tree, QListWidget#localList { background: #f5f6f3; }
+QSplitter::handle { background: #dfe2dc; }
+QSplitter::handle:hover { background: #aab76f; }
+QTreeWidget#tree, QListWidget#localList { border: 0; outline: none; padding: 2px 6px; }
+QTreeView::branch:selected { background: #f0f3cc; }
+QLabel#sideTitle { font-size: 18px; font-weight: 650; }
+QLabel#sectionCaption { font: bold 11px "Consolas"; color: #626a70; }
+QLabel#mainHeading { font: bold 30px "Consolas"; }
+QLabel#muted { color: #626a70; font-size: 13px; }
+QLabel#dbPath { color: #525c57; font: 12px "Consolas"; }
+QPushButton, QToolButton { color: #101418; background: white; border: 1px solid #ccd1ca; border-radius: 4px; }
+QPushButton { min-height: 21px; padding: 5px 12px; font-weight: 600; }
+QPushButton:hover, QToolButton:hover { background: #f0f2e8; border-color: #a8b399; }
+QPushButton:pressed, QToolButton:pressed { background: #e2e8c2; }
+QPushButton:disabled, QToolButton:disabled { color: #89918c; background: #f2f3ef; border-color: #dfe2dc; }
+QPushButton#primary { color: white; background: #101418; border: 1px solid #101418; border-bottom: 3px solid #bccc02; }
+QPushButton#primary:hover { background: #343c3d; }
+QPushButton#sync { color: #101418; background: #bccc02; border-color: #bccc02; padding: 6px 13px; }
+QPushButton#sync:hover { background: #cedd25; }
+QPushButton#sync:disabled { color: #59604a; background: #a3ac73; border-color: #a3ac73; }
+QLineEdit, QComboBox, QSpinBox { background: white; color: #101418; border: 1px solid #c9cfc7; border-radius: 4px; padding: 4px 8px; min-height: 23px; selection-background-color: #dde6b4; selection-color: #101418; }
+QLineEdit:focus, QComboBox:focus, QSpinBox:focus { border-color: #909d03; }
+QComboBox QAbstractItemView { background: white; selection-background-color: #f0f3cc; selection-color: #101418; }
+QTableView { background: white; border: 1px solid #dfe2dc; border-radius: 4px; selection-background-color: #f0f3cc; selection-color: #101418; outline: none; }
+QHeaderView { background: #e9ebe5; }
+QHeaderView::section { border: none; background: #e9ebe5; color: #57615c; font-weight: 600; font-size: 12px; padding: 0 8px; }
+QTableCornerButton::section { background: #e9ebe5; border: none; }
+QFrame#inlineEditor { background: white; border: 1px solid #91a000; border-radius: 3px; }
+QFrame#inlineEditor QLineEdit, QFrame#inlineEditor QComboBox { min-height: 17px; padding: 0 3px; border: 0; font: bold 14px "Consolas"; }
+QFrame#inlineEditor QToolButton { border: 0; padding: 1px; background: #f2f4ee; }
+QFrame#inlineEditor QToolButton#confirm { background: #eaf0c5; }
+QFrame#inlineEditor QToolButton:hover { background: #d9e3ae; }
+QLabel#dialogTitle { font: bold 26px "Consolas"; }
+QLabel#fieldLabel { color: #545d59; font-size: 13px; font-weight: 600; }
+QLabel#validation { color: #a43e2d; }
+QFrame#addressStrip { background: #f5f6f3; border: 1px solid #dfe2dc; border-radius: 4px; }
+QFrame#dialogFooter { background: #f5f6f3; border-top: 1px solid #dfe2dc; }
+QPushButton#accessChoice { font-size: 12px; padding: 5px 9px; }
+QPushButton#accessChoice:checked { background: #f0f3cc; border: 1px solid #a2b000; }
+

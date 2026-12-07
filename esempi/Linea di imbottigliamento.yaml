@@ -1,0 +1,73 @@
+versione: 1
+intervallo_polling_ms: 500
+server:
+- nome: Confezionamento
+  ip: 192.168.1.10
+  porta: 102
+  rack: 0
+  slot: 1
+  blocchi_dati:
+  - numero: 999
+    nome: Produzione
+    variabili:
+    - nome: Stato macchina
+      tipo: INT
+      offset_byte: 24
+      accesso: lettura
+    - nome: Velocità target
+      tipo: INT
+      offset_byte: 60
+      accesso: lettura_scrittura
+    - nome: Contatore pezzi
+      tipo: DINT
+      offset_byte: 32
+      accesso: lettura
+    - nome: Marcia
+      tipo: BOOL
+      offset_byte: 3
+      bit: 0
+      accesso: lettura
+  - numero: 100
+    nome: Ordini
+    variabili:
+    - nome: Codice ordine
+      tipo: STRING
+      offset_byte: 100
+      lunghezza_massima: 18
+      accesso: lettura_scrittura
+    - nome: Ricetta
+      tipo: STRING
+      offset_byte: 80
+      lunghezza_massima: 18
+      accesso: lettura_scrittura
+- nome: Riempimento
+  ip: 192.168.1.11
+  porta: 102
+  rack: 0
+  slot: 1
+  blocchi_dati:
+  - numero: 250
+    nome: Misure
+    variabili:
+    - nome: Velocità attuale
+      tipo: INT
+      offset_byte: 60
+      accesso: lettura
+    - nome: Allarme
+      tipo: BOOL
+      offset_byte: 24
+      bit: 1
+      accesso: lettura
+    - nome: Temperatura prodotto
+      tipo: REAL
+      offset_byte: 40
+      accesso: lettura
+    - nome: Totale bottiglie
+      tipo: UDINT
+      offset_byte: 48
+      accesso: lettura
+    - nome: Lotto corrente
+      tipo: STRING
+      offset_byte: 80
+      lunghezza_massima: 18
+      accesso: lettura
